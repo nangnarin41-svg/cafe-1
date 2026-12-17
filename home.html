@@ -10,13 +10,11 @@
 
         body {
 
-            margin: 0;
-
-            font-family: Arial;
-
             background: #17120F;
 
             color: white;
+
+            font-family: Arial;
 
             text-align: center;
 
@@ -34,9 +32,9 @@
 
             color: #D6A66E;
 
-            text-decoration: none;
-
             margin: 15px;
+
+            text-decoration: none;
 
         }
 
@@ -46,17 +44,23 @@
 
         }
 
-        video {
+        input, textarea {
 
-            width: 70%;
+            padding: 12px;
 
-            border-radius: 15px;
+            margin: 10px;
+
+            width: 250px;
 
         }
 
-        .content {
+        button {
 
-            padding: 40px;
+            padding: 12px 30px;
+
+            background: #D6A66E;
+
+            border: none;
 
         }
 
@@ -68,36 +72,39 @@
 
 <nav>
 
-    <h2>RIN Caffe</h2>
+    <h2>Rin Caffe</h2>
 
-    <a href="home.html">Home</a>
+    <a href="/home.html">Home</a>
 
-    <a href="schedule.html">Schedule</a>
+    <a href="/schedule.html">Schedule</a>
 
-    <a href="contact.html">Contact Us</a>
+    <a href="/contact.html">Contact Us</a>
 
 </nav>
 
-<div class="content">
+<h1>Contact Us for order </h1>
+<ul>
+   <a href="https://www.facebook.com/share/1CjQ5UvrG4/?mibextid=wwXIfr">
+        <li>Join  Facebook
+    </li>
+    </a>
+    <a href="https://www.instagram.com/narin_zz1?gwpx=c3EybWJkcDhybHlt&utm_source=qr">
+        <li>Join  Instagram
+        </li>
+    </a>
+<h2>Send Us a Message</h2>
 
-    <h1>A Perfect Coffee</h1>
+<form>
 
-    <h2>For Every Moment</h2>
+    <input type="text" placeholder="Your Name"><br>
 
-    <p>Fresh Coffee, Beautiful Moments.</p>
+    <input type="email" placeholder="Your Email"><br>
 
-    <video controls autoplay muted loop>
+    <textarea placeholder="Your Message"></textarea><br>
 
-        <source src="/website hw/The Magic of Coffee _ The Starbucks Coffee Company.mp4
-        " type="video/mp4">
+    <button type="submit">Send Message</button>
 
-    </video>
-
-    <h2>Our Best Coffee</h2>
-
-    <p>Enjoy our delicious coffee every day.</p>
-
-</div>
+</form>
 
 </body>
 
